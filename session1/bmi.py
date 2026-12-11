@@ -26,3 +26,4 @@ if st.button("Calculate my BMI"):
     m1.metric("BMI", f"{bmi:.1f}")
     m2.metric("Category", category)
     st.info(f"💡 Tip: {tip}")
+    
